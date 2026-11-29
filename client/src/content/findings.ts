@@ -525,34 +525,6 @@ export const findings: Finding[] = [
       { label: "Mandate research files (CSV and method notes)", url: "https://github.com/devenandfreinds-sketch/mandate/blob/main/imports/research/six-city-civic-brief-2026-11.md" },
     ],
   },
-  {
-    slug: "flock-cameras-six-cities",
-    title: "Of Six Cities, Only DC's Police Run Flock Cameras",
-    dek: "Washington DC's police contract for 67 Flock licence-plate cameras, about 10 per 100,000 residents. New York and Seattle say they use none. Chicago has no contract, but its police pay for access to privately owned Flock cameras and searched them more than 23,000 times in three months.",
-    publishedDate: "2026-11-10",
-    category: "Public Safety",
-    sections: [
-      {
-        heading: "What the data shows",
-        paragraphs: [
-          "Flock Safety sells cameras that read licence plates and log where and when each car passed. Washington DC's Metropolitan Police Department signed a $336,000 one-year contract for 67 Flock cameras in December 2024 and extended it through 2026 for another $201,000. That is 9.7 cameras per 100,000 residents.",
-          "New York City's police department, transport department and the MTA all say they have no Flock contract. Seattle's City Council says the same. Seattle police instead fitted their whole vehicle fleet with plate readers from another vendor, then switched them off in March 2026 to comply with a new Washington state law.",
-          "Chicago has no Flock contract either, but that understates its use. The city pays a reseller for access to Flock's network of privately owned cameras, and audit logs obtained by FOX 32 show Chicago police ran more than 23,000 Flock searches from May to July 2026, without local rules governing that access.",
-          "We found no record of Flock use by police in Greater Manchester or Dublin. UK police use a national plate-reader network run through the Home Office; Ireland's Garda use mainly vehicle-mounted readers.",
-        ],
-        note: "No government publishes Flock camera counts. DC's figure comes from news reporting of the MPD contract, and it excludes Flock cameras run by federal agencies on federal land in DC.",
-      },
-    ],
-    sources: [
-      { label: "Washington Sun / NOTUS, \"D.C. Won't Say How It's Using Its Flock Cameras\", 28 August 2026", url: "https://www.notus.org/metro/dc-flock-cameras" },
-      { label: "FOX 32 Chicago, Chicago police Flock searches and audit logs, 7 October 2026", url: "https://www.fox32chicago.com/news/chicago-police-flock-searches-audit-logs" },
-      { label: "Chicago Sun-Times, Flock licence-plate readers in Chicago suburbs, 27 August 2026", url: "https://chicago.suntimes.com/crime/2026/08/27/flock-license-plate-reader-alpr-chicago-suburb" },
-      { label: "West Side Rag, \"An Upper West Side Flock Camera Map Misunderstanding\", 13 August 2026", url: "https://www.westsiderag.com/2026/08/13/an-upper-west-side-flock-camera-map-misunderstanding" },
-      { label: "Seattle City Council, Public Safety Chair statement on SPD technology, 24 February 2026", url: "https://council.seattle.gov/2026/02/24/public-safety-chair-kettle-setting-the-record-straight-on-misconceptions-about-technology-used-by-seattle-police-department-for-crime-prevention/" },
-      { label: "KUOW, Police pause licence plate readers under new Washington restrictions, 3 April 2026", url: "https://www.kuow.org/stories/police-pause-license-plate-readers-to-comply-with-new-wa-state-restrictions" },
-      { label: "U.S. Census Bureau, city population estimates, Vintage 2025", url: "https://www.census.gov/data/tables/time-series/demo/popest/2020s-total-cities-and-towns.html" },
-    ],
-  },
 ];
 
 export function getFindingBySlug(slug: string): Finding | undefined {
