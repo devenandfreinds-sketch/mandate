@@ -348,6 +348,78 @@ export const findings: Finding[] = [
       { label: "Mandate research files (CSV and method notes)", url: "https://github.com/devenandfreinds-sketch/mandate/blob/main/imports/research/six-city-civic-brief-2026-11.md" },
     ],
   },
+  {
+    slug: "big-beautiful-bill-who-gains-who-pays",
+    title: "The Big Beautiful Bill: Who Gains, Who Pays",
+    dek: "CBO projects that the 2025 budget law leaves the poorest tenth of households $1,214 a year worse off while the richest tenth gain $13,622. It cuts Medicaid and SNAP, adds $3.4 trillion to deficits, and gives ICE $74.85 billion.",
+    publishedDate: "2026-11-29",
+    category: "Federal Budget",
+    sections: [
+      {
+        heading: "Who gains and who pays",
+        paragraphs: [
+          "The One Big Beautiful Bill Act was signed by President Trump on Independence Day, July 4, 2025. The law gives most of its tax cuts to the highest earners and pays for them in part by cutting food aid, health coverage, and programs for low-income, high-need communities. It adds $3.4 trillion to federal deficits and funds record spending on immigration enforcement.",
+          "The Congressional Budget Office (CBO) found that, even with the tax cuts, the Medicaid and SNAP changes leave households in the bottom tenth with about 3.1% less income, a loss of $1,214 a year. The wealthiest tenth gain about $13,622 a year on average (2.7% of income), and middle-income households gain about $800 to $1,200.",
+        ],
+        note: "CBO's household figures are projections, averaged over 2026–2034 in 2025 dollars, not changes that have already happened. They leave out tariffs, interest on the added debt and effects on economic growth.",
+      },
+      {
+        heading: "Cuts to food aid, health coverage and community programs",
+        paragraphs: [
+          "SNAP is cut by $187 billion over ten years, about 20%. Medicaid is cut by $990 billion over ten years, and the work requirement alone accounts for $326 billion. CBO projects that 10 million more people will be uninsured in 2034. SNAP enrollment fell from 41.6 million people in July 2025 to 36.1 million in July 2026, and Medicaid work requirements begin at the turn of 2027.",
+          "The law also took back $2.4 billion in Neighborhood Access and Equity grants, which often supported underserved neighborhoods and areas of need. It rescinded the unspent balance of the $2.8 billion Environmental and Climate Justice grant program, which funded community groups in disadvantaged, often low-income communities.",
+          "Other cuts include programs for diesel emissions reduction, air pollution in schools, and environmental and climate data collection. Many communities rely on these resources. Cuts to Medicaid, SNAP, and community grants fall hardest on struggling low-income communities and widen the gap between high- and low-income households.",
+        ],
+      },
+      {
+        heading: "How the Big Beautiful Bill adds up",
+        paragraphs: [
+          "CBO estimates that the One Big Beautiful Bill Act's tax cuts will reduce federal revenue by about $4.5 trillion from 2025 to 2034. Its $1.1 trillion in spending cuts, mostly to Medicaid and SNAP, only cover about a quarter of that, so the law adds $3.394 trillion to deficits. Interest on the extra borrowing adds another $718 billion, bringing the total to $4.1 trillion. If Congress makes the temporary tax breaks for tips, overtime and seniors permanent after 2028, the cost rises to $5.0 trillion.",
+          "The law also raised the debt limit by $5 trillion, to $41.1 trillion, which lets the government keep borrowing.",
+        ],
+      },
+      {
+        heading: "Immigration enforcement",
+        paragraphs: [
+          "ICE receives $74.85 billion through fiscal 2029, against a regular budget of about $10 billion a year. That is roughly seven years of budget in one law. It includes $45 billion for detention, enough to expand capacity from about 59,000 to 100,000 beds; about $30 billion for staffing and operations, including funding to hire 10,000 additional officers; and about $2 billion to expand 287(g) agreements, which let local police carry out federal immigration enforcement. The law also provides $46.5 billion for the border wall.",
+          "Between January 2025 and April 2026, the average daily number of people in ICE detention rose 71%, to 67,204. The Big Beautiful Bill moves money away from public aid and toward immigration enforcement.",
+        ],
+        note: "The breakdown of ICE's money into detention beds, staffing and 287(g) agreements comes from analyses by the Brennan Center for Justice and Reason, not from a government table.",
+      },
+      {
+        heading: "Conclusion",
+        paragraphs: [
+          "The One Big Beautiful Bill Act will shape federal tax and spending policy for years, and lawmakers still disagree sharply about who it helps. On June 12, 2025, the Congressional Budget Office (CBO) released an analysis finding that the bill would reduce resources for the lowest-income households, mainly because of cuts to Medicaid and SNAP, while the highest earners would gain the most. Rep. Brendan Boyle of Pennsylvania, the top Democrat on the House Budget Committee, had requested the analysis. In a statement released that day, he said it showed the bill \"would be one of the largest transfers of wealth from working families to the ultra-rich in American history.\"",
+          "Republicans rejected that view. House Ways and Means Chairman Jason Smith, a Missouri Republican who helped write the bill's tax provisions, argued that \"the legislation doubles down on pro-growth, pro-family policies that directly benefit low- and middle-income families.\" Whether the law lives up to Smith's promise or Boyle's warning will depend on how its tax cuts, spending cuts and long-term costs actually play out for American families.",
+        ],
+      },
+    ],
+    sources: [
+      { label: "Congressional Budget Office, \"How the 2025 Reconciliation Act (Public Law 119-21) Will Affect the Distribution of Resources Available to Households\" (August 2025)", url: "https://www.cbo.gov/interactive/2025-reconciliation-act" },
+      { label: "Congressional Budget Office, \"Estimated Budgetary Effects of Public Law 119-21\" (July 21, 2025)", url: "https://www.cbo.gov/publication/61570" },
+      { label: "Congressional Budget Office, \"Effects on Deficits and the Debt of Public Law 119-21\" (August 4, 2025)", url: "https://www.cbo.gov/publication/61466" },
+      { label: "Congressional Research Service, \"The Debt Limit\" (IF10292, 2026)", url: "https://www.congress.gov/crs_external_products/IF/PDF/IF10292/IF10292.21.pdf" },
+      { label: "USDA Food and Nutrition Service, SNAP national monthly data, FY2023–FY2026 (data as of October 9, 2026)", url: "https://www.fns.usda.gov/pd/supplemental-nutrition-assistance-program-snap" },
+      { label: "U.S. Government Accountability Office, \"Immigration Detention: Waste and Performance Issues at Camp East Montana\" (GAO-26-108886, June 9, 2026)", url: "https://files.gao.gov/reports/GAO-26-108886/index.html" },
+      { label: "U.S. Government Accountability Office, \"Environmental Protection Agency: Environmental and Climate Justice Block Grants Program\" (B-337485, October 7, 2026)", url: "https://www.gao.gov/products/b-337485" },
+      { label: "House Budget Committee Democrats, \"CBO Analysis Shows Republican Budget Bill Sends Majority of Benefits to the Ultra-Rich\" (June 12, 2025)", url: "https://democrats-budget.house.gov/news/press-releases/cbo-analysis-shows-republican-budget-bill-sends-majority-benefits-ultra-rich" },
+      { label: "Roll Call, \"CBO: GOP Budget Bill Would Take From the Poor, Give to the Rich\" (June 12, 2025)", url: "https://rollcall.com/2025/06/12/cbo-gop-budget-bill-would-take-from-the-poor-give-to-the-rich/" },
+      { label: "Georgetown University Center for Children and Families, \"New CBO Health Coverage Estimates of Budget Reconciliation Law\" (August 14, 2025)", url: "https://ccf.georgetown.edu/2025/08/14/new-cbo-health-coverage-estimates-of-budget-reconciliation-law/" },
+      { label: "Healthcare Dive, \"10 Million More Uninsured Under Trump, GOP Megabill: CBO\" (July 2025)", url: "https://www.healthcaredive.com/news/10-million-uninsured-trump-gop-megabill-congressional-budget-office-cbo/753739/" },
+      { label: "Center on Budget and Policy Priorities, \"Republican Megabill Trades Essential Support to Low-Income People for Skewed Tax Cuts\" (2025)", url: "https://www.cbpp.org/research/federal-tax/republican-megabill-trades-essential-support-to-low-income-people-for-skewed" },
+      { label: "Center on Budget and Policy Priorities, \"Congress Must Delay SNAP Cost Shift to Stanch SNAP Participation Losses\" (2026)", url: "https://www.cbpp.org/blog/congress-must-delay-snap-cost-shift-to-stanch-snap-participation-losses-which-far-exceed-cbos" },
+      { label: "Committee for a Responsible Federal Budget, \"What's In the One Big Beautiful Bill Act?\" (2025)", url: "https://www.crfb.org/blogs/whats-one-big-beautiful-bill-act" },
+      { label: "American Action Forum, \"CBO Estimates the Fiscal Impact of the One Big Beautiful Bill\" (August 2025)", url: "https://www.americanactionforum.org/insight/cbo-estimates-the-fiscal-impact-of-the-one-big-beautiful-bill/" },
+      { label: "Transportation for America, \"Congress's New Budget Reconciliation Bill Takes Back Billions From Locally Led Projects Across the Country\" (July 8, 2025)", url: "https://t4america.org/2025/07/08/congresss-new-budget-reconciliation-bill-takes-back-billions-from-locally-led-projects-across-the-country/" },
+      { label: "Sidley Austin, \"H.R.1: What You Should Know About the Environmental and Energy Provisions in the 'One Big Beautiful Bill' Act\" (July 2025)", url: "https://environmentalhealthsafetybrief.sidley.com/?p=6251" },
+      { label: "Brennan Center for Justice, \"Big Budget Act Creates a 'Deportation-Industrial Complex'\" (2025)", url: "https://www.brennancenter.org/our-work/analysis-opinion/big-budget-act-creates-deportation-industrial-complex" },
+      { label: "Reason, \"4 Ways the 'Big Beautiful Bill' Supercharged Trump's Immigration Crackdown\" (July 1, 2026)", url: "https://reason.com/2026/07/01/4-ways-the-big-beautiful-bill-supercharged-trumps-immigration-crackdown/" },
+      { label: "Axios, \"How the GOP Spending Bill Will Fund Immigration Enforcement\" (July 3, 2025)", url: "https://www.axios.com/2025/07/03/immigration-spending-increases-trump-big-beautiful-bill" },
+      { label: "Public Citizen, \"$75 Billion for ICE, Cuts for Citizens: How the Big Ugly Law Betrays Americans\" (2026)", url: "https://www.citizen.org/news/75-billion-for-ice-cuts-for-citizens-how-the-big-ugly-law-betrays-americans/" },
+      { label: "Yahoo News, \"ICE Detention Funding Now 5 Times Higher Than Federal Prison System Budget\" (July 2025)", url: "https://www.yahoo.com/news/ice-detention-funding-now-5-183138907.html" },
+      { label: "Mandate research files: claim-by-claim sources, charts and CSVs", url: "https://github.com/devenandfreinds-sketch/mandate/blob/main/imports/research/obbba-policy-analysis-2026-11/README.md" },
+    ],
+  },
 ];
 
 export function getFindingBySlug(slug: string): Finding | undefined {
