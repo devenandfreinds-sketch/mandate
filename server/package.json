@@ -14,7 +14,8 @@
     "import": "tsx src/import/cli.ts",
     "admin:set-password": "tsx src/scripts/setAdminPassword.ts",
     "test": "vitest run",
-    "outreach:set-password": "tsx src/scripts/setOutreachPassword.ts"
+    "outreach:set-password": "tsx src/scripts/setOutreachPassword.ts",
+    "briefing:import": "tsx src/scripts/importBriefing.ts"
   },
   "dependencies": {
     "@mandate/shared": "*",

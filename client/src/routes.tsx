@@ -15,6 +15,8 @@ import { ResearchMapPage } from "@/pages/ResearchMapPage";
 import { ResearchJurisdictionDetailPage } from "@/pages/ResearchJurisdictionDetailPage";
 import { ContributePage } from "@/pages/ContributePage";
 import { OutreachPage } from "@/pages/OutreachPage";
+import { ListenPage } from "@/pages/ListenPage";
+import { EpisodePage } from "@/pages/EpisodePage";
 import { AdminLoginPage } from "@/pages/admin/AdminLoginPage";
 import { AdminImportsPage } from "@/pages/admin/AdminImportsPage";
 import { AdminPipelinePage } from "@/pages/admin/AdminPipelinePage";
@@ -42,6 +44,8 @@ export function AppRoutes() {
       <Route path="/research/:jurisdictionSlug" element={<ResearchJurisdictionDetailPage />} />
       <Route path="/contribute" element={<ContributePage />} />
       <Route path="/team" element={<TeamPage />} />
+      <Route path="/listen" element={<ListenPage />} />
+      <Route path="/listen/:slug" element={<EpisodePage />} />
       {/* Unlisted: no nav link anywhere. Password-protected inside the page. */}
       <Route path="/outreach" element={<OutreachPage />} />
       <Route path="/admin/login" element={<AdminLoginPage />} />

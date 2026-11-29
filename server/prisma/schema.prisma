@@ -675,3 +675,27 @@ model OutreachTemplate {
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 }
+
+// "Mandate Weekly" audio episodes for the public Listen tab (docs/LISTEN.md). The audio lives in the
+// row so the site needs no separate file host; list queries must never select `audio`.
+model Briefing {
+  id              String    @id @default(cuid())
+  slug            String    @unique
+  title           String
+  episodeDate     DateTime
+  summary         String
+  deepDiveTopic   String?
+  durationSeconds Int?
+  chapters        Json? // [{title, startSeconds}]
+  transcript      String // speaker-tagged script, "HOST: ..." / "ANALYST: ..."
+  sources         Json? // [{label, url}]
+  status          String    @default("published") // published | draft
+  audio           Bytes
+  audioMimeType   String    @default("audio/mp4")
+  audioSizeBytes  Int
+  publishedAt     DateTime?
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+
+  @@index([status, episodeDate])
+}
